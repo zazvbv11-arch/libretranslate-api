@@ -1,0 +1,14 @@
+app = "libretranslate-api"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  LT_LOAD_ONLY = "en,es,fr,ar,it,de,pt"
+
+[[services]]
+  internal_port = 5000
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 80
